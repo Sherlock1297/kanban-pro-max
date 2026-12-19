@@ -1,0 +1,382 @@
+@import "tailwindcss";
+
+/* Dark mode is driven by next-themes via the `dark` class on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------------------------------------------------------------------------
+ * Design tokens. Components use only the semantic Tailwind colors below
+ * (bg-surface, text-fg-muted, bg-blue-soft, …), never raw hex values.
+ * ------------------------------------------------------------------------- */
+:root {
+  color-scheme: light;
+
+  --canvas: #e8e8ed;
+  --fg: #111116;
+  --fg-muted: #6c6c77;
+  --fg-subtle: #9a9aa5;
+
+  /* Frosted glass panels */
+  --surface: rgb(250 250 252 / 0.72);
+  --surface-strong: rgb(255 255 255 / 0.9);
+  --surface-border: rgb(255 255 255 / 0.75);
+  --inset: rgb(17 17 22 / 0.045);
+  --inset-strong: rgb(17 17 22 / 0.08);
+  --line: rgb(17 17 22 / 0.08);
+  --shadow-panel: 0 1px 0 rgb(255 255 255 / 0.8) inset, 0 12px 32px -12px rgb(20 20 40 / 0.18);
+  --shadow-pop: 0 24px 60px -16px rgb(20 20 40 / 0.3);
+  --scrim: rgb(120 120 135 / 0.35);
+
+  /* Accent: blue by default, see [data-accent] below (Settings → Appearance). */
+  --accent: #0b63e5;
+  --accent-hi: #2f80f7;
+  --accent-strong: #0656d1;
+  --accent-soft: color-mix(in oklab, var(--accent) 12%, transparent);
+  --accent-fg: #ffffff;
+
+  /* Frost of .glass; "Reduce transparency" turns it off. */
+  --glass-filter: blur(24px) saturate(160%);
+
+  /* Tones: projects, priorities, statuses */
+  --blue: #2f6fec;
+  --blue-soft: #dce7fd;
+  --blue-ink: #1b4fb6;
+  --purple: #8b4cf0;
+  --purple-soft: #ebe2fd;
+  --purple-ink: #5b2bb0;
+  --pink: #e64a8a;
+  --pink-soft: #fbe0eb;
+  --pink-ink: #a8245c;
+  --green: #22a55a;
+  --green-soft: #daf2e3;
+  --green-ink: #17703e;
+  --orange: #f07a1a;
+  --orange-soft: #fde6d3;
+  --orange-ink: #b5530a;
+  --teal: #14a3a3;
+  --teal-soft: #d4f0ef;
+  --teal-ink: #0c6f6f;
+  --red: #e5283a;
+  --red-soft: #fde0e2;
+  --red-ink: #c4172a;
+  --gray: #8e8e99;
+  --gray-soft: #ebebef;
+  --gray-ink: #5f5f6a;
+
+  /* Home "Today" rings. Checked for color-vision deficiency in light and dark (ΔE ≥ 8);
+     the rings also differ by position and are labelled with values. */
+  --ring-tasks: #e64a8a;
+  --ring-focus: #46b04b;
+  --ring-meetings: #2f6fec;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --canvas: #141418;
+  --fg: #f3f3f6;
+  --fg-muted: #9c9ca8;
+  --fg-subtle: #6d6d78;
+
+  --surface: rgb(34 34 42 / 0.72);
+  --surface-strong: rgb(42 42 52 / 0.92);
+  --surface-border: rgb(255 255 255 / 0.08);
+  --inset: rgb(255 255 255 / 0.05);
+  --inset-strong: rgb(255 255 255 / 0.09);
+  --line: rgb(255 255 255 / 0.08);
+  --shadow-panel: 0 1px 0 rgb(255 255 255 / 0.05) inset, 0 12px 32px -12px rgb(0 0 0 / 0.6);
+  --shadow-pop: 0 24px 60px -16px rgb(0 0 0 / 0.7);
+  --scrim: rgb(0 0 0 / 0.5);
+
+  --accent: #4b8dff;
+  --accent-hi: #5c9bff;
+  --accent-strong: #2a6fef;
+  --accent-soft: color-mix(in oklab, var(--accent) 18%, transparent);
+
+  --blue-soft: rgb(47 111 236 / 0.2);
+  --blue-ink: #8db4ff;
+  --purple-soft: rgb(139 76 240 / 0.22);
+  --purple-ink: #c4a6ff;
+  --pink-soft: rgb(230 74 138 / 0.2);
+  --pink-ink: #ff9cc4;
+  --green-soft: rgb(34 165 90 / 0.2);
+  --green-ink: #7fdca5;
+  --orange-soft: rgb(240 122 26 / 0.2);
+  --orange-ink: #ffb57a;
+  --teal-soft: rgb(20 163 163 / 0.2);
+  --teal-ink: #7fdddd;
+  --red-soft: rgb(229 40 58 / 0.2);
+  --red-ink: #ff8a95;
+  --gray-soft: rgb(255 255 255 / 0.08);
+  --gray-ink: #b4b4bf;
+}
+
+/* ---------------------------------------------------------------------------
+ * Settings → Appearance. Attributes on <html> are set before the first paint by an
+ * inline script (features/appearance); [data-accent] and [data-wallpaper] also work on
+ * any element, which is how the pickers preview each option.
+ * ------------------------------------------------------------------------- */
+
+/* Accents */
+[data-accent="purple"] {
+  --accent: #7c3aed;
+  --accent-hi: #8b5cf6;
+  --accent-strong: #6d28d9;
+}
+[data-accent="raspberry"] {
+  --accent: #d6246e;
+  --accent-hi: #e04585;
+  --accent-strong: #bd1a5e;
+}
+[data-accent="rust"] {
+  --accent: #c2410c;
+  --accent-hi: #d9561c;
+  --accent-strong: #a8380a;
+}
+[data-accent="green"] {
+  --accent: #15803d;
+  --accent-hi: #1f9a4d;
+  --accent-strong: #116a33;
+}
+[data-accent="graphite"] {
+  --accent: #2b2b33;
+  --accent-hi: #45454f;
+  --accent-strong: #1f1f25;
+}
+[data-accent="blue"] {
+  --accent: #0b63e5;
+  --accent-hi: #2f80f7;
+  --accent-strong: #0656d1;
+  --accent-fg: #ffffff;
+}
+.dark[data-accent="blue"],
+.dark [data-accent="blue"] {
+  --accent: #4b8dff;
+  --accent-hi: #5c9bff;
+  --accent-strong: #2a6fef;
+}
+.dark[data-accent="purple"],
+.dark [data-accent="purple"] {
+  --accent: #a78bfa;
+  --accent-hi: #b69cfb;
+  --accent-strong: #8b5cf6;
+}
+.dark[data-accent="raspberry"],
+.dark [data-accent="raspberry"] {
+  --accent: #f0609b;
+  --accent-hi: #f37aab;
+  --accent-strong: #d6246e;
+}
+.dark[data-accent="rust"],
+.dark [data-accent="rust"] {
+  --accent: #f2884e;
+  --accent-hi: #f59a66;
+  --accent-strong: #d9561c;
+}
+.dark[data-accent="green"],
+.dark [data-accent="green"] {
+  --accent: #4ccf7f;
+  --accent-hi: #66d892;
+  --accent-strong: #22a55a;
+}
+/* A light graphite in the dark: the text on it turns dark. */
+.dark[data-accent="graphite"],
+.dark [data-accent="graphite"] {
+  --accent: #e4e4ea;
+  --accent-hi: #f1f1f5;
+  --accent-strong: #c9c9d2;
+  --accent-fg: #111116;
+}
+
+/* Wallpapers: background-image layers over the canvas color. */
+:root {
+  --wp-sheen: radial-gradient(140% 70% at 25% 115%, rgb(255 255 255 / 0.4), transparent 60%);
+  --wp-aurora-layers:
+    var(--wp-sheen), radial-gradient(70% 60% at 100% 0%, #d4dcff, transparent 60%),
+    linear-gradient(135deg, #8fa6ff, #5b6bea 60%, #8a7cf0);
+  --wp-smoke-layers:
+    var(--wp-sheen), radial-gradient(70% 60% at 100% 0%, #f2f2f5, transparent 60%),
+    linear-gradient(135deg, #d6d6dc, #a6a6b0 55%, #cbcbd2);
+  --wp-tide-layers:
+    var(--wp-sheen), radial-gradient(70% 60% at 100% 0%, #b9f0f0, transparent 60%),
+    linear-gradient(135deg, #3d8bfd, #4fb6f5 45%, #8b6cf5);
+  --wp-bloom-layers:
+    var(--wp-sheen), radial-gradient(70% 60% at 100% 0%, #ffd9a8, transparent 60%),
+    linear-gradient(135deg, #f37ab8, #f59a9a 50%, #b88cf0);
+  --wp-ember-layers:
+    var(--wp-sheen), radial-gradient(70% 60% at 100% 0%, #ffd66b, transparent 60%),
+    linear-gradient(135deg, #f7704a, #f59443 50%, #f5b24f);
+  --wp-grove-layers:
+    var(--wp-sheen), radial-gradient(70% 60% at 100% 0%, #d9f58a, transparent 60%),
+    linear-gradient(135deg, #2fbf71, #43c49a 50%, #22a6a6);
+  --wp-dusk-layers:
+    var(--wp-sheen), radial-gradient(70% 60% at 100% 0%, #f2c6a8, transparent 60%),
+    linear-gradient(135deg, #7d7fb8, #9a8fbf 50%, #b79fbd);
+
+  --wp-ash: linear-gradient(#e8e8ed, #e8e8ed);
+  --wp-sand: linear-gradient(160deg, #f4ece2, #e9dccb);
+  --wp-sage: linear-gradient(160deg, #e7eee5, #d8e3d6);
+  --wp-aurora: var(--wp-aurora-layers);
+  --wp-smoke: var(--wp-smoke-layers);
+  --wp-tide: var(--wp-tide-layers);
+  --wp-bloom: var(--wp-bloom-layers);
+  --wp-ember: var(--wp-ember-layers);
+  --wp-grove: var(--wp-grove-layers);
+  --wp-dusk: var(--wp-dusk-layers);
+}
+
+/* In the dark the colorful wallpapers sit under a dimming layer. */
+.dark {
+  --wp-dim: linear-gradient(rgb(12 12 16 / 0.66), rgb(12 12 16 / 0.66));
+  --wp-ash: linear-gradient(#141418, #141418);
+  --wp-sand: linear-gradient(160deg, #1d1a16, #171411);
+  --wp-sage: linear-gradient(160deg, #161b17, #111512);
+  --wp-aurora: var(--wp-dim), var(--wp-aurora-layers);
+  --wp-smoke: var(--wp-dim), var(--wp-smoke-layers);
+  --wp-tide: var(--wp-dim), var(--wp-tide-layers);
+  --wp-bloom: var(--wp-dim), var(--wp-bloom-layers);
+  --wp-ember: var(--wp-dim), var(--wp-ember-layers);
+  --wp-grove: var(--wp-dim), var(--wp-grove-layers);
+  --wp-dusk: var(--wp-dim), var(--wp-dusk-layers);
+}
+
+[data-wallpaper="ash"] {
+  background-image: var(--wp-ash);
+}
+[data-wallpaper="sand"] {
+  background-image: var(--wp-sand);
+}
+[data-wallpaper="sage"] {
+  background-image: var(--wp-sage);
+}
+[data-wallpaper="aurora"] {
+  background-image: var(--wp-aurora);
+}
+[data-wallpaper="smoke"] {
+  background-image: var(--wp-smoke);
+}
+[data-wallpaper="tide"] {
+  background-image: var(--wp-tide);
+}
+[data-wallpaper="bloom"] {
+  background-image: var(--wp-bloom);
+}
+[data-wallpaper="ember"] {
+  background-image: var(--wp-ember);
+}
+[data-wallpaper="grove"] {
+  background-image: var(--wp-grove);
+}
+[data-wallpaper="dusk"] {
+  background-image: var(--wp-dusk);
+}
+
+/* Glass: "Clear" lets more of the wallpaper through. */
+html[data-glass="clear"] {
+  --surface: rgb(250 250 252 / 0.48);
+}
+html.dark[data-glass="clear"] {
+  --surface: rgb(34 34 42 / 0.5);
+}
+
+/* Reduce transparency: solid surfaces, no frost. */
+html[data-reduce-transparency] {
+  --surface: #f6f6f8;
+  --surface-strong: #ffffff;
+  --glass-filter: none;
+}
+html.dark[data-reduce-transparency] {
+  --surface: #222229;
+  --surface-strong: #2a2a33;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --color-canvas: var(--canvas);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-surface: var(--surface);
+  --color-surface-strong: var(--surface-strong);
+  --color-inset: var(--inset);
+  --color-inset-strong: var(--inset-strong);
+  --color-line: var(--line);
+  --color-scrim: var(--scrim);
+
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-fg: var(--accent-fg);
+
+  --color-blue: var(--blue);
+  --color-blue-soft: var(--blue-soft);
+  --color-blue-ink: var(--blue-ink);
+  --color-purple: var(--purple);
+  --color-purple-soft: var(--purple-soft);
+  --color-purple-ink: var(--purple-ink);
+  --color-pink: var(--pink);
+  --color-pink-soft: var(--pink-soft);
+  --color-pink-ink: var(--pink-ink);
+  --color-green: var(--green);
+  --color-green-soft: var(--green-soft);
+  --color-green-ink: var(--green-ink);
+  --color-orange: var(--orange);
+  --color-orange-soft: var(--orange-soft);
+  --color-orange-ink: var(--orange-ink);
+  --color-teal: var(--teal);
+  --color-teal-soft: var(--teal-soft);
+  --color-teal-ink: var(--teal-ink);
+  --color-red: var(--red);
+  --color-red-soft: var(--red-soft);
+  --color-red-ink: var(--red-ink);
+  --color-gray: var(--gray);
+  --color-gray-soft: var(--gray-soft);
+  --color-gray-ink: var(--gray-ink);
+
+  --color-ring-tasks: var(--ring-tasks);
+  --color-ring-focus: var(--ring-focus);
+  --color-ring-meetings: var(--ring-meetings);
+
+  --radius-panel: 28px;
+  --radius-tile: 18px;
+
+  --shadow-panel: var(--shadow-panel);
+  --shadow-pop: var(--shadow-pop);
+}
+
+/* Frosted glass surface used by panels, the sidebar, the topbar and popovers. */
+@utility glass {
+  background-color: var(--surface);
+  border: 1px solid var(--surface-border);
+  box-shadow: var(--shadow-panel);
+  backdrop-filter: var(--glass-filter);
+}
+
+/* Accent call-to-action: gradient fill with a soft glow. */
+@utility accent-fill {
+  color: var(--accent-fg);
+  background-image: linear-gradient(180deg, var(--accent-hi), var(--accent-strong));
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.35),
+    0 8px 20px -6px color-mix(in oklab, var(--accent) 70%, transparent);
+}
+
+@layer base {
+  html {
+    background-color: var(--canvas);
+    background-image: var(--wp-ash);
+    background-attachment: fixed;
+    background-size: cover;
+  }
+
+  body {
+    color: var(--fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}

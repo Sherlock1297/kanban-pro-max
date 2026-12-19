@@ -1,0 +1,702 @@
+{
+  "Metadata": {
+    "title": "Pane",
+    "description": "Pane"
+  },
+  "Validation": {
+    "required": "Обязательное поле",
+    "tooShort": "Минимум {min, plural, one {# символ} few {# символа} many {# символов} other {# символа}}",
+    "tooLong": "Максимум {max, plural, one {# символ} few {# символа} many {# символов} other {# символа}}",
+    "invalidOption": "Выберите значение из списка",
+    "invalid": "Некорректное значение",
+    "dueBeforeStart": "Срок не может быть раньше начала",
+    "pickAtLeast": "{min, plural, one {Выберите хотя бы один вариант} few {Выберите хотя бы #} many {Выберите хотя бы #} other {Выберите хотя бы #}}"
+  },
+  "NotFoundPage": {
+    "title": "Страница не найдена",
+    "backHome": "На главную"
+  },
+  "ErrorPage": {
+    "title": "Что-то пошло не так",
+    "retry": "Попробовать снова"
+  },
+  "Nav": {
+    "label": "Основная навигация",
+    "home": "Главная",
+    "tasks": "Задачи",
+    "calendar": "Календарь",
+    "projects": "Проекты",
+    "insights": "Аналитика",
+    "team": "Команда",
+    "settings": "Настройки",
+    "pinned": "Закреплённые",
+    "openTasks": "{count, plural, one {# открытая задача} few {# открытые задачи} many {# открытых задач} other {# открытых задачи}}",
+    "menu": "Меню",
+    "openMenu": "Открыть меню"
+  },
+  "Topbar": {
+    "search": "Поиск",
+    "toggleTheme": "Переключить тему"
+  },
+  "CommandPalette": {
+    "title": "Поиск",
+    "placeholder": "Поиск задач, проектов, людей…",
+    "pages": "Страницы",
+    "projects": "Проекты",
+    "people": "Люди",
+    "goToPage": "Перейти на страницу",
+    "noResults": "Ничего не найдено",
+    "actions": "Действия",
+    "newTask": "Новая задача",
+    "newTaskHint": "Добавить на доску",
+    "tasks": "Задачи",
+    "startFocus": "Начать фокус-сессию",
+    "startFocusHint": "{minutes, plural, one {# минута} few {# минуты} many {# минут} other {# минуты}}"
+  },
+  "Notifications": {
+    "title": "Уведомления",
+    "open": "Открыть уведомления",
+    "unread": "Есть непрочитанные",
+    "markAllRead": "Прочитать все",
+    "empty": "Новых уведомлений нет",
+    "mention": "{name} упоминает вас в «{subject}»",
+    "review_request": "{name} просит вашего ревью: «{subject}»",
+    "ready": "«{subject}» можно смотреть",
+    "event_moved": "{name} переносит встречу «{subject}»"
+  },
+  "QuickCreate": {
+    "open": "Создать",
+    "newTask": "Новая задача",
+    "focus": "Фокус на {minutes} мин",
+    "newProject": "Новый проект",
+    "newEvent": "Новое событие"
+  },
+  "Task": {
+    "status": {
+      "todo": "К выполнению",
+      "in_progress": "В работе",
+      "in_review": "На ревью",
+      "done": "Готово"
+    },
+    "priority": {
+      "low": "Низкий",
+      "medium": "Средний",
+      "high": "Высокий",
+      "urgent": "Срочно"
+    },
+    "due": {
+      "label": "Срок",
+      "today": "Сегодня",
+      "tomorrow": "Завтра",
+      "yesterday": "Вчера",
+      "overdue": "Просрочено",
+      "completed": "Завершено"
+    },
+    "estimate": "{hours} ч",
+    "subtasksProgress": "Подзадачи: {done} из {total}",
+    "comments": "{count, plural, one {# комментарий} few {# комментария} many {# комментариев} other {# комментария}}",
+    "markDone": "Отметить «{title}» выполненной",
+    "reopen": "Вернуть «{title}» в работу"
+  },
+  "Tasks": {
+    "subtitle": "{open, plural, one {# открытая задача} few {# открытые задачи} many {# открытых задач} other {# открытой задачи}} в {projects, plural, one {# проекте} other {# проектах}}",
+    "stats": {
+      "open": "Открыто",
+      "dueThisWeek": "Срок на этой неделе",
+      "overdue": "Просрочено",
+      "doneThisWeek": "Сделано за неделю"
+    },
+    "view": {
+      "label": "Вид",
+      "board": "Доска",
+      "list": "Список"
+    },
+    "newTask": "Новая задача",
+    "board": {
+      "addTask": "Добавить задачу в «{status}»"
+    },
+    "list": {
+      "title": "Все задачи",
+      "count": "{count, plural, one {# задача} few {# задачи} many {# задач} other {# задачи}} на доске",
+      "sortLabel": "Сортировка",
+      "sortDue": "Срок",
+      "sortPriority": "Приоритет",
+      "toggleGroup": "Свернуть или развернуть «{status}»"
+    },
+    "empty": "Нет задач, подходящих под фильтры"
+  },
+  "TaskFilters": {
+    "label": "Фильтры задач",
+    "allProjects": "Все проекты",
+    "mineOnly": "Только мои",
+    "anyPriority": "Любой приоритет",
+    "search": "Фильтр по названию, проекту или человеку"
+  },
+  "TaskDrawer": {
+    "close": "Закрыть",
+    "status": "Статус",
+    "assignee": "Исполнитель",
+    "due": "Срок",
+    "estimate": "Оценка",
+    "project": "Проект",
+    "subtasks": "Подзадачи",
+    "addSubtask": "Добавить подзадачу",
+    "add": "Добавить",
+    "comments": "Комментарии",
+    "noComments": "Комментариев пока нет",
+    "writeComment": "Написать комментарий",
+    "post": "Отправить",
+    "commentFailed": "Не удалось отправить комментарий. Попробуйте ещё раз.",
+    "markDone": "Готово",
+    "reopen": "Вернуть в работу",
+    "delete": "Удалить задачу"
+  },
+  "CreateTask": {
+    "title": "Новая задача",
+    "close": "Закрыть",
+    "submit": "Добавить",
+    "fields": {
+      "title": "Название",
+      "titlePlaceholder": "Что нужно сделать?",
+      "project": "Проект",
+      "assignee": "Исполнитель",
+      "priority": "Приоритет",
+      "due": "Срок",
+      "status": "Статус",
+      "estimate": "Оценка (часы)"
+    },
+    "error": "Не удалось создать задачу. Попробуйте ещё раз."
+  },
+  "People": {
+    "count": "{count, plural, one {# человек} few {# человека} many {# человек} other {# человека}}",
+    "more": "Ещё {count}"
+  },
+  "Home": {
+    "greeting": "{period, select, morning {Доброе утро} afternoon {Добрый день} other {Добрый вечер}}, {name}",
+    "subtitle": "{date} · {meetings, plural, one {# встреча} few {# встречи} many {# встреч} other {# встречи}} и {tasks, plural, one {# задача} few {# задачи} many {# задач} other {# задачи}} на сегодня",
+    "stats": {
+      "doneToday": "Сделано сегодня",
+      "focusToday": "Фокус сегодня",
+      "overdue": "Просрочено"
+    },
+    "newTask": "Новая задача",
+    "next": "Далее: {time}",
+    "today": {
+      "title": "Сегодня",
+      "description": "Замкните кольца",
+      "tasks": "Задачи",
+      "focus": "Фокус",
+      "meetings": "Встречи"
+    },
+    "upNext": {
+      "title": "Далее",
+      "calendar": "Календарь",
+      "now": "Сейчас · до {end}",
+      "join": "Войти",
+      "empty": "Сегодня в календаре больше ничего нет"
+    },
+    "myTasks": {
+      "title": "Мои задачи",
+      "description": "На сегодня и просроченные",
+      "allTasks": "Все задачи",
+      "empty": "На сегодня ничего не запланировано. Наслаждайтесь тишиной."
+    },
+    "lastWeek": {
+      "title": "Последние 7 дней",
+      "description": "Задачи, завершённые командой",
+      "openInsights": "Открыть аналитику",
+      "finished": "завершено за 7 дней",
+      "change": "{value} к предыдущим 7",
+      "chartLabel": "Завершённые задачи по дням",
+      "bar": "{date}: {count, plural, one {завершена # задача} few {завершены # задачи} many {завершено # задач} other {завершено # задачи}}",
+      "today": "Сегодня"
+    }
+  },
+  "Event": {
+    "kind": {
+      "meeting": "Встреча",
+      "review": "Ревью",
+      "team": "Команда",
+      "focus": "Фокус-блок"
+    },
+    "videoCall": "Видеозвонок",
+    "today": "Сегодня",
+    "tomorrow": "Завтра",
+    "yesterday": "Вчера",
+    "duration": {
+      "minutes": "{minutes} мин",
+      "hours": "{hours} ч"
+    }
+  },
+  "EventDrawer": {
+    "close": "Закрыть",
+    "when": "Когда",
+    "where": "Где",
+    "nowhere": "Не указано",
+    "project": "Проект",
+    "noProject": "Без проекта",
+    "people": "Участники",
+    "joinCall": "Войти в звонок",
+    "remove": "Удалить"
+  },
+  "Focus": {
+    "title": "Фокус",
+    "description": "Остров следит за временем",
+    "length": "Длительность сессии",
+    "preset": "{minutes} мин",
+    "ready": "Готов",
+    "focusing": "Фокус",
+    "paused": "Пауза",
+    "break": "Перерыв",
+    "focusOn": "Фокус на",
+    "noTask": "Без задачи — просто фокус",
+    "start": "Начать фокус",
+    "pause": "Пауза",
+    "resume": "Продолжить",
+    "stop": "Стоп",
+    "skipBreak": "Пропустить перерыв",
+    "hours": "{value} ч",
+    "focusedToday": "В фокусе сегодня",
+    "focusedSummary": "{hours} · {sessions, plural, one {# сессия} few {# сессии} many {# сессий} other {# сессии}}",
+    "goalProgress": "{hours} из {goal}",
+    "island": "Таймер фокуса",
+    "justFocus": "Фокус",
+    "focusOnThis": "Фокус на задаче",
+    "inFocus": "В фокусе"
+  },
+  "User": {
+    "status": {
+      "online": "В сети",
+      "away": "Нет на месте",
+      "in_focus": "В фокусе",
+      "in_meeting": "На встрече"
+    },
+    "team": {
+      "product": "Продукт",
+      "design": "Дизайн",
+      "engineering": "Разработка",
+      "marketing": "Маркетинг"
+    },
+    "localTime": {
+      "yours": "Ваше время",
+      "same": "Как у вас",
+      "ahead": "На {hours} ч впереди",
+      "behind": "На {hours} ч позади"
+    }
+  },
+  "Project": {
+    "status": {
+      "planning": "Планирование",
+      "in_progress": "В работе",
+      "in_review": "На ревью",
+      "shipped": "Выпущен"
+    },
+    "color": {
+      "blue": "Синий",
+      "purple": "Фиолетовый",
+      "pink": "Розовый",
+      "green": "Зелёный",
+      "orange": "Оранжевый",
+      "teal": "Бирюзовый"
+    },
+    "icon": {
+      "rocket": "Ракета",
+      "smartphone": "Телефон",
+      "layout-grid": "Сетка",
+      "leaf": "Лист",
+      "flame": "Пламя",
+      "chart-column": "График"
+    },
+    "pin": "Закрепить",
+    "pinned": "Закреплён",
+    "pinLabel": "Закрепить «{name}»"
+  },
+  "Projects": {
+    "subtitle": "{inFlight} в работе · {shipped} выпущено",
+    "stats": {
+      "active": "Активные",
+      "shipped": "Выпущено",
+      "onTrack": "Идут по плану",
+      "dueThisMonth": "Срок в этом месяце"
+    },
+    "filter": {
+      "label": "Показать проекты",
+      "all": "Все",
+      "active": "Активные",
+      "planning": "Планирование",
+      "shipped": "Выпущенные"
+    },
+    "newProject": "Новый проект",
+    "empty": "Здесь пока нет проектов",
+    "card": {
+      "nextMilestone": "Следующая веха",
+      "noMilestones": "Вех пока нет",
+      "shipped": "Выпущен",
+      "allMilestonesMet": "Все вехи пройдены",
+      "due": "Срок {date}",
+      "tasks": "{done}/{total} задач"
+    }
+  },
+  "CreateProject": {
+    "title": "Новый проект",
+    "close": "Закрыть",
+    "submit": "Создать",
+    "fields": {
+      "name": "Название",
+      "namePlaceholder": "Что вы запускаете?",
+      "description": "Описание",
+      "descriptionPlaceholder": "Пара строк о цели проекта",
+      "color": "Цвет",
+      "icon": "Иконка",
+      "lead": "Руководитель",
+      "status": "Статус",
+      "start": "Начало",
+      "due": "Срок"
+    },
+    "error": "Не удалось создать проект. Попробуйте ещё раз."
+  },
+  "ProjectPage": {
+    "back": "Все проекты",
+    "missing": "Этого проекта больше нет",
+    "stats": {
+      "progress": "Прогресс",
+      "open": "Открытые задачи",
+      "done": "Готово",
+      "daysLeft": "Дней осталось"
+    },
+    "overview": {
+      "title": "Обзор",
+      "lead": "Руководитель",
+      "status": "Статус",
+      "today": "Сегодня",
+      "started": "Начало",
+      "due": "Срок",
+      "people": "Участники",
+      "leadStatus": "Руководитель · {status}"
+    },
+    "milestones": {
+      "title": "Вехи",
+      "reached": "Пройдено {reached} из {total}",
+      "done": "Готово",
+      "next": "Следующая",
+      "toggle": "Веха пройдена: {title}",
+      "empty": "Вех пока нет"
+    },
+    "comingUp": {
+      "title": "Скоро",
+      "calendar": "Календарь",
+      "empty": "Ничего не запланировано"
+    },
+    "activity": {
+      "title": "Недавние действия",
+      "completed": "<strong>{name}</strong> завершает «{title}»",
+      "empty": "Пока ничего"
+    },
+    "burnUp": {
+      "title": "Burn-up",
+      "description": "Выполненные задачи против общего числа за всё время проекта",
+      "done": "Готово",
+      "total": "Всего",
+      "tasks": "{count, plural, one {# задача} few {# задачи} many {# задач} other {# задачи}}",
+      "summary": "С {from} по {to}: выполнено {done} из {total} задач",
+      "notStarted": "График начнётся {date}",
+      "openTasks": "Задачи проекта «{name}»"
+    },
+    "tasks": {
+      "title": "Задачи",
+      "summary": "{open} открыто · {done} готово",
+      "addTask": "Добавить задачу",
+      "show": "Показать",
+      "hide": "Скрыть",
+      "empty": "Задач пока нет"
+    },
+    "newEvent": "Новое событие"
+  },
+  "CreateEvent": {
+    "title": "Новое событие",
+    "close": "Закрыть",
+    "submit": "Добавить",
+    "fields": {
+      "title": "Название",
+      "titlePlaceholder": "Что запланировано?",
+      "kind": "Тип",
+      "project": "Проект",
+      "noProject": "Без проекта",
+      "date": "Дата",
+      "time": "Начало",
+      "duration": "Длительность",
+      "location": "Место",
+      "locationPlaceholder": "Комната или адрес",
+      "video": "Видеозвонок",
+      "people": "Участники"
+    },
+    "error": "Не удалось создать событие. Попробуйте ещё раз."
+  },
+  "Calendar": {
+    "subtitle": "{count, plural, one {# событие} few {# события} many {# событий} other {# события}} на этой неделе",
+    "today": "Сегодня",
+    "previousMonth": "Предыдущий месяц",
+    "nextMonth": "Следующий месяц",
+    "previousWeek": "Предыдущая неделя",
+    "nextWeek": "Следующая неделя",
+    "view": {
+      "label": "Вид календаря",
+      "month": "Месяц",
+      "week": "Неделя"
+    },
+    "newEvent": "Новое событие",
+    "milestone": "Веха: {title} · {project}",
+    "dayLabel": "{date}, {count, plural, =0 {нет событий} one {# событие} few {# события} many {# событий} other {# события}}",
+    "more": "+{count} ещё",
+    "dayPanel": {
+      "today": "Сегодня",
+      "summary": "{date} · {count, plural, =0 {нет событий} one {# событие} few {# события} many {# событий} other {# события}}",
+      "addEvent": "Добавить",
+      "noEvents": "Ничего не запланировано",
+      "dueToday": "Срок сегодня",
+      "dueOn": "Срок {date}",
+      "noTasks": "Задач со сроком нет"
+    },
+    "week": {
+      "count": "{count, plural, one {# событие} few {# события} many {# событий} other {# события}}",
+      "hint": "Нажмите на пустой слот, чтобы добавить",
+      "addAt": "Добавить событие: {day}, {time}"
+    }
+  },
+  "Team": {
+    "title": "Команда",
+    "subtitle": "{people, plural, one {# человек} few {# человека} many {# человек} other {# человека}} · {teams, plural, one {# команда} few {# команды} many {# команд} other {# команды}}",
+    "all": "Все",
+    "filter": "Фильтр по команде",
+    "stats": {
+      "online": "Сейчас в сети",
+      "inFocus": "В фокусе",
+      "averageLoad": "Средняя загрузка"
+    },
+    "card": {
+      "you": "Вы",
+      "workload": "Загрузка",
+      "hours": "{hours} ч",
+      "openTasks": "<strong>{count}</strong> {count, plural, one {открытая задача} few {открытые задачи} many {открытых задач} other {открытой задачи}}",
+      "profile": "Профиль",
+      "email": "Написать письмо: {name}"
+    }
+  },
+  "PersonDrawer": {
+    "close": "Закрыть",
+    "status": "Статус",
+    "localTime": "Местное время",
+    "email": "Почта",
+    "workload": "Загрузка",
+    "load": "{hours} из {capacity} ч",
+    "openTasks": "{count, plural, one {# открытая задача} few {# открытые задачи} many {# открытых задач} other {# открытой задачи}}",
+    "noTasks": "Открытых задач нет",
+    "sendEmail": "Написать письмо"
+  },
+  "Invite": {
+    "open": "Пригласить",
+    "close": "Закрыть",
+    "title": "Пригласить в команду",
+    "description": "Человек присоединится, как только примет приглашение",
+    "submit": "Отправить",
+    "sentTitle": "Приглашение отправлено",
+    "sentText": "{email} появится в команде, когда примет приглашение.",
+    "done": "Готово",
+    "alreadyInvited": "Этот адрес уже в команде или приглашён",
+    "error": "Не удалось отправить приглашение. Попробуйте ещё раз.",
+    "fields": {
+      "name": "Имя",
+      "email": "Почта",
+      "role": "Роль",
+      "rolePlaceholder": "Продуктовый дизайнер",
+      "team": "Команда"
+    }
+  },
+  "Insights": {
+    "title": "Аналитика",
+    "subtitle": "Как команда работала последние {days, plural, one {# день} few {# дня} many {# дней} other {# дня}}",
+    "range": "Период",
+    "rangeOption": "{days} дн",
+    "exportCsv": "Экспорт CSV",
+    "stats": {
+      "completed": "Выполнено",
+      "onTimeRate": "Доля в срок",
+      "focusHours": "Часы фокуса",
+      "cycleTime": "Среднее время цикла",
+      "points": "{value} п.п.",
+      "hoursUnit": " ч",
+      "days": "{value} дн"
+    },
+    "throughput": {
+      "title": "Пропускная способность",
+      "description": "Задачи, закрытые за день",
+      "table": "Таблица",
+      "finished": "закрыто",
+      "change": "{value} к предыдущим {days, plural, one {# день} few {# дня} many {# дней} other {# дня}}",
+      "current": "Последние {days, plural, one {# день} few {# дня} many {# дней} other {# дня}}",
+      "previous": "Предыдущие {days, plural, one {# день} few {# дня} many {# дней} other {# дня}}",
+      "date": "Дата",
+      "chartLabel": "Закрытые задачи по дням: {total} за {days, plural, one {# день} few {# дня} many {# дней} other {# дня}}. Стрелки переключают дни.",
+      "point": "{date}: {current} сейчас, {previous} в предыдущем периоде"
+    },
+    "byProject": {
+      "title": "По проектам",
+      "description": "Куда ушла сделанная работа",
+      "empty": "За этот период ничего не закрыто",
+      "finished": "закрыто",
+      "project": "Проект",
+      "tasks": "Задачи",
+      "share": "Доля"
+    },
+    "focus": {
+      "title": "Фокус",
+      "description": "Часы фокуса команды по дням",
+      "summary": "{hours, plural, one {час} few {часа} many {часов} other {часа}} · около {perDay} ч в день",
+      "hoursShort": "{hours} ч",
+      "chartLabel": "Часы фокуса команды по дням: {hours} за {days, plural, one {# день} few {# дня} many {# дней} other {# дня}}. Стрелки переключают дни.",
+      "point": "{date}: {hours} ч"
+    },
+    "onTime": {
+      "title": "В срок",
+      "description": "Задачи, закрытые за последние {days, plural, one {# день} few {# дня} many {# дней} other {# дня}}",
+      "empty": "За этот период ничего не закрыто",
+      "caption": "закрыто в срок или раньше",
+      "onTime": "<strong>{count}</strong> в срок",
+      "late": "<strong>{count}</strong> с опозданием",
+      "slowest": "Дольше всех открыты",
+      "age": "{days} дн",
+      "open": "открыта"
+    },
+    "workload": {
+      "title": "Загрузка",
+      "description": "Часы открытых задач относительно недельной нормы",
+      "over": "{count, plural, one {# перегружен} few {# перегружены} many {# перегружены} other {# перегружены}}",
+      "allWithin": "Все в пределах нормы",
+      "legend": {
+        "open": "Открытые задачи",
+        "capacity": "Норма",
+        "over": "Сверх нормы"
+      },
+      "meter": "Загрузка: {name}",
+      "value": "{hours} из {capacity} ч",
+      "hours": "{hours} ч"
+    }
+  },
+  "Settings": {
+    "title": "Настройки",
+    "subtitle": "Ваш профиль, внешний вид Pane и когда он вас отвлекает",
+    "sections": "Разделы настроек",
+    "profile": {
+      "title": "Профиль",
+      "description": "Как вас видит команда",
+      "name": "Имя",
+      "email": "Почта",
+      "role": "Роль"
+    },
+    "notifications": {
+      "title": "Уведомления",
+      "description": "О чём Pane вам напомнит",
+      "mentions": {
+        "title": "Упоминания",
+        "description": "Когда вас @упоминают"
+      },
+      "dueDates": {
+        "title": "Сроки",
+        "description": "Утром в день срока вашей задачи"
+      },
+      "meetings": {
+        "title": "Встречи",
+        "description": "За пять минут до начала"
+      },
+      "dailyDigest": {
+        "title": "Ежедневная сводка",
+        "description": "Одна сводка в 9:00"
+      },
+      "focusFinished": {
+        "title": "Фокус завершён",
+        "description": "Когда заканчивается сессия"
+      }
+    },
+    "appearance": {
+      "title": "Внешний вид",
+      "description": "Всё приложение окрашивается сквозь стекло",
+      "theme": {
+        "title": "Тема",
+        "description": "«Авто» следует за системой",
+        "light": "Светлая",
+        "dark": "Тёмная",
+        "system": "Авто"
+      },
+      "wallpaper": {
+        "title": "Обои",
+        "names": {
+          "ash": "Пепел",
+          "sand": "Песок",
+          "sage": "Шалфей",
+          "aurora": "Аврора",
+          "smoke": "Дым",
+          "tide": "Прилив",
+          "bloom": "Цветение",
+          "ember": "Угли",
+          "grove": "Роща",
+          "dusk": "Сумерки"
+        }
+      },
+      "accent": {
+        "title": "Акцент",
+        "names": {
+          "blue": "Синий",
+          "purple": "Фиолетовый",
+          "raspberry": "Малиновый",
+          "rust": "Ржавый",
+          "green": "Зелёный",
+          "graphite": "Графит"
+        }
+      },
+      "glass": {
+        "title": "Стекло",
+        "description": "«Прозрачное» сильнее показывает обои",
+        "clear": "Прозрачное",
+        "tinted": "Тонированное"
+      },
+      "reduceTransparency": {
+        "title": "Уменьшить прозрачность",
+        "description": "Сплошные поверхности без матового стекла"
+      }
+    },
+    "focus": {
+      "title": "Фокус",
+      "description": "Таймер, который ведёт островок",
+      "session": "Сессия",
+      "break": "Перерыв",
+      "minutesUnit": "мин",
+      "shorterSession": "Короче сессия",
+      "longerSession": "Длиннее сессия",
+      "shorterBreak": "Короче перерыв",
+      "longerBreak": "Длиннее перерыв",
+      "startTitle": "Начать сессию сейчас",
+      "startDescription": "{minutes} мин, затем перерыв {breakMinutes} мин",
+      "running": "Сессия уже идёт",
+      "start": "Начать"
+    },
+    "data": {
+      "title": "Данные",
+      "description": "Ваша копия демо-пространства",
+      "export": {
+        "title": "Экспорт задач в CSV",
+        "description": "{count, plural, one {# задача} few {# задачи} many {# задач} other {# задачи}}, по строке на каждую"
+      },
+      "reset": {
+        "title": "Сбросить демо-данные",
+        "description": "Вернуть исходное пространство",
+        "confirmTitle": "Сбросить демо-данные?",
+        "confirmText": "Задачи, проекты, события, комментарии и сессии фокуса вернутся к исходным. Настройки внешнего вида и фокуса сохранятся.",
+        "cancel": "Отмена",
+        "confirm": "Сбросить",
+        "resetting": "Сбрасываем…",
+        "error": "Не удалось сбросить данные. Попробуйте ещё раз.",
+        "done": "Демо-данные возвращены к исходным."
+      }
+    }
+  }
+}

@@ -1,0 +1,702 @@
+{
+  "Metadata": {
+    "title": "Pane",
+    "description": "Pane"
+  },
+  "Validation": {
+    "required": "This field is required",
+    "tooShort": "At least {min, plural, one {# character} other {# characters}}",
+    "tooLong": "At most {max, plural, one {# character} other {# characters}}",
+    "invalidOption": "Choose a value from the list",
+    "invalid": "Invalid value",
+    "dueBeforeStart": "The due date can’t be before the start",
+    "pickAtLeast": "{min, plural, one {Choose at least one} other {Choose at least #}}"
+  },
+  "NotFoundPage": {
+    "title": "Page not found",
+    "backHome": "Back to home"
+  },
+  "ErrorPage": {
+    "title": "Something went wrong",
+    "retry": "Try again"
+  },
+  "Nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "tasks": "Tasks",
+    "calendar": "Calendar",
+    "projects": "Projects",
+    "insights": "Insights",
+    "team": "Team",
+    "settings": "Settings",
+    "pinned": "Pinned",
+    "openTasks": "{count, plural, one {# open task} other {# open tasks}}",
+    "menu": "Menu",
+    "openMenu": "Open menu"
+  },
+  "Topbar": {
+    "search": "Search",
+    "toggleTheme": "Toggle theme"
+  },
+  "CommandPalette": {
+    "title": "Search",
+    "placeholder": "Search tasks, projects, people…",
+    "pages": "Pages",
+    "projects": "Projects",
+    "people": "People",
+    "goToPage": "Go to page",
+    "noResults": "No results",
+    "actions": "Actions",
+    "newTask": "New task",
+    "newTaskHint": "Add to the board",
+    "tasks": "Tasks",
+    "startFocus": "Start a focus session",
+    "startFocusHint": "{minutes, plural, one {# minute} other {# minutes}}"
+  },
+  "Notifications": {
+    "title": "Notifications",
+    "open": "Open notifications",
+    "unread": "Unread notifications",
+    "markAllRead": "Mark all read",
+    "empty": "You are all caught up",
+    "mention": "{name} mentioned you on “{subject}”",
+    "review_request": "{name} asked for your review on “{subject}”",
+    "ready": "{subject} is ready to watch",
+    "event_moved": "{name} moved your {subject}"
+  },
+  "QuickCreate": {
+    "open": "Create",
+    "newTask": "New task",
+    "focus": "Focus for {minutes} min",
+    "newProject": "New project",
+    "newEvent": "New event"
+  },
+  "Task": {
+    "status": {
+      "todo": "To do",
+      "in_progress": "In progress",
+      "in_review": "In review",
+      "done": "Done"
+    },
+    "priority": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "urgent": "Urgent"
+    },
+    "due": {
+      "label": "Due",
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "yesterday": "Yesterday",
+      "overdue": "Overdue",
+      "completed": "Completed"
+    },
+    "estimate": "{hours} h",
+    "subtasksProgress": "{done} of {total} subtasks done",
+    "comments": "{count, plural, one {# comment} other {# comments}}",
+    "markDone": "Mark “{title}” done",
+    "reopen": "Reopen “{title}”"
+  },
+  "Tasks": {
+    "subtitle": "{open} open across {projects, plural, one {# project} other {# projects}}",
+    "stats": {
+      "open": "Open",
+      "dueThisWeek": "Due this week",
+      "overdue": "Overdue",
+      "doneThisWeek": "Done this week"
+    },
+    "view": {
+      "label": "View",
+      "board": "Board",
+      "list": "List"
+    },
+    "newTask": "New task",
+    "board": {
+      "addTask": "Add a task to “{status}”"
+    },
+    "list": {
+      "title": "All tasks",
+      "count": "{count} on the board",
+      "sortLabel": "Sort by",
+      "sortDue": "Due",
+      "sortPriority": "Priority",
+      "toggleGroup": "Collapse or expand “{status}”"
+    },
+    "empty": "No tasks match these filters"
+  },
+  "TaskFilters": {
+    "label": "Task filters",
+    "allProjects": "All projects",
+    "mineOnly": "Mine only",
+    "anyPriority": "Any priority",
+    "search": "Filter by title, project or person"
+  },
+  "TaskDrawer": {
+    "close": "Close",
+    "status": "Status",
+    "assignee": "Assignee",
+    "due": "Due",
+    "estimate": "Estimate",
+    "project": "Project",
+    "subtasks": "Subtasks",
+    "addSubtask": "Add a subtask",
+    "add": "Add",
+    "comments": "Comments",
+    "noComments": "No comments yet",
+    "writeComment": "Write a comment",
+    "post": "Post",
+    "commentFailed": "Could not post the comment. Please try again.",
+    "markDone": "Mark done",
+    "reopen": "Reopen",
+    "delete": "Delete task"
+  },
+  "CreateTask": {
+    "title": "New task",
+    "close": "Close",
+    "submit": "Add",
+    "fields": {
+      "title": "Title",
+      "titlePlaceholder": "What needs doing?",
+      "project": "Project",
+      "assignee": "Assignee",
+      "priority": "Priority",
+      "due": "Due",
+      "status": "Status",
+      "estimate": "Estimate (hours)"
+    },
+    "error": "Could not create the task. Please try again."
+  },
+  "People": {
+    "count": "{count, plural, one {# person} other {# people}}",
+    "more": "{count} more"
+  },
+  "Home": {
+    "greeting": "{period, select, morning {Good morning} afternoon {Good afternoon} other {Good evening}}, {name}",
+    "subtitle": "{date} · {meetings, plural, one {# meeting} other {# meetings}} and {tasks, plural, one {# task} other {# tasks}} left today",
+    "stats": {
+      "doneToday": "Done today",
+      "focusToday": "Focus today",
+      "overdue": "Overdue"
+    },
+    "newTask": "New task",
+    "next": "Next: {time}",
+    "today": {
+      "title": "Today",
+      "description": "Close your rings",
+      "tasks": "Tasks",
+      "focus": "Focus",
+      "meetings": "Meetings"
+    },
+    "upNext": {
+      "title": "Up next",
+      "calendar": "Calendar",
+      "now": "Now · until {end}",
+      "join": "Join",
+      "empty": "Nothing else on the calendar today"
+    },
+    "myTasks": {
+      "title": "My tasks",
+      "description": "Due today and late",
+      "allTasks": "All tasks",
+      "empty": "Nothing due today. Enjoy the calm."
+    },
+    "lastWeek": {
+      "title": "Last 7 days",
+      "description": "Tasks the team finished",
+      "openInsights": "Open Insights",
+      "finished": "finished in 7 days",
+      "change": "{value} vs the 7 before",
+      "chartLabel": "Tasks finished per day",
+      "bar": "{date}: {count, plural, one {# task} other {# tasks}} finished",
+      "today": "Today"
+    }
+  },
+  "Event": {
+    "kind": {
+      "meeting": "Meeting",
+      "review": "Review",
+      "team": "Team",
+      "focus": "Focus block"
+    },
+    "videoCall": "Video call",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "yesterday": "Yesterday",
+    "duration": {
+      "minutes": "{minutes} min",
+      "hours": "{hours} h"
+    }
+  },
+  "EventDrawer": {
+    "close": "Close",
+    "when": "When",
+    "where": "Where",
+    "nowhere": "Not set",
+    "project": "Project",
+    "noProject": "No project",
+    "people": "People",
+    "joinCall": "Join call",
+    "remove": "Remove"
+  },
+  "Focus": {
+    "title": "Focus",
+    "description": "The island keeps the time",
+    "length": "Session length",
+    "preset": "{minutes}m",
+    "ready": "Ready",
+    "focusing": "Focusing",
+    "paused": "Paused",
+    "break": "Break",
+    "focusOn": "Focus on",
+    "noTask": "No task — just focus",
+    "start": "Start focus",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stop": "Stop",
+    "skipBreak": "Skip break",
+    "hours": "{value}h",
+    "focusedToday": "Focused today",
+    "focusedSummary": "{hours} · {sessions, plural, one {# session} other {# sessions}}",
+    "goalProgress": "{hours} of {goal}",
+    "island": "Focus timer",
+    "justFocus": "Focus",
+    "focusOnThis": "Focus on this",
+    "inFocus": "In focus"
+  },
+  "User": {
+    "status": {
+      "online": "Online",
+      "away": "Away",
+      "in_focus": "In focus",
+      "in_meeting": "In a meeting"
+    },
+    "team": {
+      "product": "Product",
+      "design": "Design",
+      "engineering": "Engineering",
+      "marketing": "Marketing"
+    },
+    "localTime": {
+      "yours": "Your time",
+      "same": "Same time as you",
+      "ahead": "{hours} h ahead",
+      "behind": "{hours} h behind"
+    }
+  },
+  "Project": {
+    "status": {
+      "planning": "Planning",
+      "in_progress": "In progress",
+      "in_review": "In review",
+      "shipped": "Shipped"
+    },
+    "color": {
+      "blue": "Blue",
+      "purple": "Purple",
+      "pink": "Pink",
+      "green": "Green",
+      "orange": "Orange",
+      "teal": "Teal"
+    },
+    "icon": {
+      "rocket": "Rocket",
+      "smartphone": "Phone",
+      "layout-grid": "Grid",
+      "leaf": "Leaf",
+      "flame": "Flame",
+      "chart-column": "Chart"
+    },
+    "pin": "Pin",
+    "pinned": "Pinned",
+    "pinLabel": "Pin {name}"
+  },
+  "Projects": {
+    "subtitle": "{inFlight} in flight · {shipped} shipped",
+    "stats": {
+      "active": "Active",
+      "shipped": "Shipped",
+      "onTrack": "On track",
+      "dueThisMonth": "Due this month"
+    },
+    "filter": {
+      "label": "Show projects",
+      "all": "All",
+      "active": "Active",
+      "planning": "Planning",
+      "shipped": "Shipped"
+    },
+    "newProject": "New project",
+    "empty": "No projects here yet",
+    "card": {
+      "nextMilestone": "Next milestone",
+      "noMilestones": "No milestones yet",
+      "shipped": "Shipped",
+      "allMilestonesMet": "Every milestone met",
+      "due": "Due {date}",
+      "tasks": "{done}/{total} tasks"
+    }
+  },
+  "CreateProject": {
+    "title": "New project",
+    "close": "Close",
+    "submit": "Create",
+    "fields": {
+      "name": "Name",
+      "namePlaceholder": "What are you launching?",
+      "description": "Description",
+      "descriptionPlaceholder": "One or two lines about the goal",
+      "color": "Color",
+      "icon": "Icon",
+      "lead": "Lead",
+      "status": "Status",
+      "start": "Start",
+      "due": "Due"
+    },
+    "error": "Could not create the project. Please try again."
+  },
+  "ProjectPage": {
+    "back": "All projects",
+    "missing": "This project no longer exists",
+    "stats": {
+      "progress": "Progress",
+      "open": "Open tasks",
+      "done": "Done",
+      "daysLeft": "Days left"
+    },
+    "overview": {
+      "title": "Overview",
+      "lead": "Lead",
+      "status": "Status",
+      "today": "Today",
+      "started": "Started",
+      "due": "Due",
+      "people": "People",
+      "leadStatus": "Lead · {status}"
+    },
+    "milestones": {
+      "title": "Milestones",
+      "reached": "{reached} of {total} reached",
+      "done": "Done",
+      "next": "Next",
+      "toggle": "Milestone reached: {title}",
+      "empty": "No milestones yet"
+    },
+    "comingUp": {
+      "title": "Coming up",
+      "calendar": "Calendar",
+      "empty": "Nothing scheduled"
+    },
+    "activity": {
+      "title": "Recent activity",
+      "completed": "<strong>{name}</strong> completed “{title}”",
+      "empty": "Nothing yet"
+    },
+    "burnUp": {
+      "title": "Burn-up",
+      "description": "Tasks done against the total, over the project’s life",
+      "done": "Done",
+      "total": "Total",
+      "tasks": "{count, plural, one {# task} other {# tasks}}",
+      "summary": "From {from} to {to}: {done} of {total} tasks done",
+      "notStarted": "The chart starts on {date}",
+      "openTasks": "Tasks of {name}"
+    },
+    "tasks": {
+      "title": "Tasks",
+      "summary": "{open} open · {done} done",
+      "addTask": "Add task",
+      "show": "Show",
+      "hide": "Hide",
+      "empty": "No tasks yet"
+    },
+    "newEvent": "New event"
+  },
+  "CreateEvent": {
+    "title": "New event",
+    "close": "Close",
+    "submit": "Add",
+    "fields": {
+      "title": "Title",
+      "titlePlaceholder": "What’s happening?",
+      "kind": "Type",
+      "project": "Project",
+      "noProject": "No project",
+      "date": "Date",
+      "time": "Starts",
+      "duration": "Length",
+      "location": "Place",
+      "locationPlaceholder": "Room or address",
+      "video": "Video call",
+      "people": "People"
+    },
+    "error": "Could not create the event. Please try again."
+  },
+  "Calendar": {
+    "subtitle": "{count, plural, one {# event} other {# events}} this week",
+    "today": "Today",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month",
+    "previousWeek": "Previous week",
+    "nextWeek": "Next week",
+    "view": {
+      "label": "Calendar view",
+      "month": "Month",
+      "week": "Week"
+    },
+    "newEvent": "New event",
+    "milestone": "Milestone: {title} · {project}",
+    "dayLabel": "{date}, {count, plural, =0 {no events} one {# event} other {# events}}",
+    "more": "+{count} more",
+    "dayPanel": {
+      "today": "Today",
+      "summary": "{date} · {count, plural, =0 {no events} one {# event} other {# events}}",
+      "addEvent": "Add event",
+      "noEvents": "Nothing scheduled",
+      "dueToday": "Due today",
+      "dueOn": "Due {date}",
+      "noTasks": "No tasks due"
+    },
+    "week": {
+      "count": "{count, plural, one {# event} other {# events}}",
+      "hint": "Click an empty slot to add",
+      "addAt": "Add an event on {day} at {time}"
+    }
+  },
+  "Team": {
+    "title": "Team",
+    "subtitle": "{people, plural, one {# person} other {# people}} · {teams, plural, one {# team} other {# teams}}",
+    "all": "All",
+    "filter": "Filter by team",
+    "stats": {
+      "online": "Online now",
+      "inFocus": "In focus",
+      "averageLoad": "Average load"
+    },
+    "card": {
+      "you": "You",
+      "workload": "Workload",
+      "hours": "{hours}h",
+      "openTasks": "<strong>{count}</strong> open {count, plural, one {task} other {tasks}}",
+      "profile": "Profile",
+      "email": "Email {name}"
+    }
+  },
+  "PersonDrawer": {
+    "close": "Close",
+    "status": "Status",
+    "localTime": "Local time",
+    "email": "Email",
+    "workload": "Workload",
+    "load": "{hours} of {capacity} h",
+    "openTasks": "{count, plural, one {# open task} other {# open tasks}}",
+    "noTasks": "No open tasks",
+    "sendEmail": "Send email"
+  },
+  "Invite": {
+    "open": "Invite",
+    "close": "Close",
+    "title": "Invite someone",
+    "description": "They join as soon as they accept",
+    "submit": "Send invite",
+    "sentTitle": "Invite sent",
+    "sentText": "{email} joins the team once they accept.",
+    "done": "Done",
+    "alreadyInvited": "This email is already on the team or invited",
+    "error": "Couldn’t send the invite. Try again.",
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "rolePlaceholder": "Product Designer",
+      "team": "Team"
+    }
+  },
+  "Insights": {
+    "title": "Insights",
+    "subtitle": "How the team worked over the last {days} days",
+    "range": "Period",
+    "rangeOption": "{days}D",
+    "exportCsv": "Export CSV",
+    "stats": {
+      "completed": "Completed",
+      "onTimeRate": "On-time rate",
+      "focusHours": "Focus hours",
+      "cycleTime": "Avg cycle time",
+      "points": "{value} pts",
+      "hoursUnit": "h",
+      "days": "{value}d"
+    },
+    "throughput": {
+      "title": "Throughput",
+      "description": "Tasks finished each day",
+      "table": "Table",
+      "finished": "finished",
+      "change": "{value} vs previous {days} days",
+      "current": "Last {days} days",
+      "previous": "Previous {days} days",
+      "date": "Date",
+      "chartLabel": "Tasks finished per day, {total} in {days} days. Use the arrow keys to read each day.",
+      "point": "{date}: {current} this period, {previous} the period before"
+    },
+    "byProject": {
+      "title": "By project",
+      "description": "Where the finished work went",
+      "empty": "Nothing finished in this period",
+      "finished": "finished",
+      "project": "Project",
+      "tasks": "Tasks",
+      "share": "Share"
+    },
+    "focus": {
+      "title": "Focus",
+      "description": "Team focus hours each day",
+      "summary": "{hours, plural, one {hour} other {hours}} · about {perDay}h a day",
+      "hoursShort": "{hours}h",
+      "chartLabel": "Team focus hours per day, {hours} in {days} days. Use the arrow keys to read each day.",
+      "point": "{date}: {hours} h"
+    },
+    "onTime": {
+      "title": "On time",
+      "description": "Tasks finished in the last {days} days",
+      "empty": "Nothing finished in this period",
+      "caption": "finished on or before the due day",
+      "onTime": "<strong>{count}</strong> on time",
+      "late": "<strong>{count}</strong> late",
+      "slowest": "Slowest open tasks",
+      "age": "{days}d",
+      "open": "open"
+    },
+    "workload": {
+      "title": "Workload",
+      "description": "Open task hours against weekly capacity",
+      "over": "{count} over capacity",
+      "allWithin": "All within capacity",
+      "legend": {
+        "open": "Open work",
+        "capacity": "Capacity",
+        "over": "Over capacity"
+      },
+      "meter": "Workload of {name}",
+      "value": "{hours} of {capacity} hours",
+      "hours": "{hours}h"
+    }
+  },
+  "Settings": {
+    "title": "Settings",
+    "subtitle": "Your profile, the look of Pane, and when it nudges you",
+    "sections": "Settings sections",
+    "profile": {
+      "title": "Profile",
+      "description": "How the team sees you",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role"
+    },
+    "notifications": {
+      "title": "Notifications",
+      "description": "What Pane taps you on the shoulder for",
+      "mentions": {
+        "title": "Mentions",
+        "description": "When someone @mentions you"
+      },
+      "dueDates": {
+        "title": "Due dates",
+        "description": "The morning a task of yours is due"
+      },
+      "meetings": {
+        "title": "Meetings",
+        "description": "Five minutes before they start"
+      },
+      "dailyDigest": {
+        "title": "Daily digest",
+        "description": "One summary at 9:00 AM"
+      },
+      "focusFinished": {
+        "title": "Focus finished",
+        "description": "When a session ends"
+      }
+    },
+    "appearance": {
+      "title": "Appearance",
+      "description": "The whole app re-tints through its glass",
+      "theme": {
+        "title": "Theme",
+        "description": "Auto follows your system",
+        "light": "Light",
+        "dark": "Dark",
+        "system": "Auto"
+      },
+      "wallpaper": {
+        "title": "Wallpaper",
+        "names": {
+          "ash": "Ash",
+          "sand": "Sand",
+          "sage": "Sage",
+          "aurora": "Aurora",
+          "smoke": "Smoke",
+          "tide": "Tide",
+          "bloom": "Bloom",
+          "ember": "Ember",
+          "grove": "Grove",
+          "dusk": "Dusk"
+        }
+      },
+      "accent": {
+        "title": "Accent",
+        "names": {
+          "blue": "Blue",
+          "purple": "Purple",
+          "raspberry": "Raspberry",
+          "rust": "Rust",
+          "green": "Green",
+          "graphite": "Graphite"
+        }
+      },
+      "glass": {
+        "title": "Glass",
+        "description": "Clear shows more of the wallpaper",
+        "clear": "Clear",
+        "tinted": "Tinted"
+      },
+      "reduceTransparency": {
+        "title": "Reduce transparency",
+        "description": "Solid surfaces, no frost"
+      }
+    },
+    "focus": {
+      "title": "Focus",
+      "description": "The timer the island keeps",
+      "session": "Session",
+      "break": "Break",
+      "minutesUnit": "min",
+      "shorterSession": "Shorter session",
+      "longerSession": "Longer session",
+      "shorterBreak": "Shorter break",
+      "longerBreak": "Longer break",
+      "startTitle": "Start a session now",
+      "startDescription": "{minutes} minutes, then a {breakMinutes}-minute break",
+      "running": "A session is already running",
+      "start": "Start"
+    },
+    "data": {
+      "title": "Data",
+      "description": "Your copy of the demo workspace",
+      "export": {
+        "title": "Export tasks as CSV",
+        "description": "{count, plural, one {# task} other {# tasks}}, one row each"
+      },
+      "reset": {
+        "title": "Reset demo data",
+        "description": "Back to the sample workspace",
+        "confirmTitle": "Reset demo data?",
+        "confirmText": "Tasks, projects, events, comments and focus sessions go back to the sample workspace. Your appearance and focus settings stay.",
+        "cancel": "Cancel",
+        "confirm": "Reset",
+        "resetting": "Resetting…",
+        "error": "Couldn’t reset the data. Try again.",
+        "done": "The demo data is back to the sample workspace."
+      }
+    }
+  }
+}

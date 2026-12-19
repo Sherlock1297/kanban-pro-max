@@ -1,0 +1,2 @@
+# Prettier expects LF; keep it on every OS regardless of core.autocrlf.
+* text=auto eol=lf

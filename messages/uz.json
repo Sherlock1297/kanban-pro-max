@@ -1,0 +1,702 @@
+{
+  "Metadata": {
+    "title": "Pane",
+    "description": "Pane"
+  },
+  "Validation": {
+    "required": "Majburiy maydon",
+    "tooShort": "Kamida {min} ta belgi",
+    "tooLong": "Ko‘pi bilan {max} ta belgi",
+    "invalidOption": "Ro‘yxatdan qiymat tanlang",
+    "invalid": "Noto‘g‘ri qiymat",
+    "dueBeforeStart": "Muddat boshlanishdan oldin bo‘lishi mumkin emas",
+    "pickAtLeast": "Kamida {min} tasini tanlang"
+  },
+  "NotFoundPage": {
+    "title": "Sahifa topilmadi",
+    "backHome": "Bosh sahifaga"
+  },
+  "ErrorPage": {
+    "title": "Nimadir xato ketdi",
+    "retry": "Qayta urinish"
+  },
+  "Nav": {
+    "label": "Asosiy navigatsiya",
+    "home": "Bosh sahifa",
+    "tasks": "Vazifalar",
+    "calendar": "Kalendar",
+    "projects": "Loyihalar",
+    "insights": "Tahlil",
+    "team": "Jamoa",
+    "settings": "Sozlamalar",
+    "pinned": "Mahkamlangan",
+    "openTasks": "{count} ta ochiq vazifa",
+    "menu": "Menyu",
+    "openMenu": "Menyuni ochish"
+  },
+  "Topbar": {
+    "search": "Qidiruv",
+    "toggleTheme": "Mavzuni almashtirish"
+  },
+  "CommandPalette": {
+    "title": "Qidiruv",
+    "placeholder": "Vazifalar, loyihalar, odamlarni qidirish…",
+    "pages": "Sahifalar",
+    "projects": "Loyihalar",
+    "people": "Odamlar",
+    "goToPage": "Sahifaga o‘tish",
+    "noResults": "Hech narsa topilmadi",
+    "actions": "Amallar",
+    "newTask": "Yangi vazifa",
+    "newTaskHint": "Doskaga qo‘shish",
+    "tasks": "Vazifalar",
+    "startFocus": "Fokus sessiyasini boshlash",
+    "startFocusHint": "{minutes} daqiqa"
+  },
+  "Notifications": {
+    "title": "Bildirishnomalar",
+    "open": "Bildirishnomalarni ochish",
+    "unread": "O‘qilmaganlar bor",
+    "markAllRead": "Hammasini o‘qildi deb belgilash",
+    "empty": "Yangi bildirishnomalar yo‘q",
+    "mention": "{name} sizni «{subject}» da eslatdi",
+    "review_request": "{name} «{subject}» bo‘yicha sharhingizni so‘ramoqda",
+    "ready": "«{subject}» tomosha qilishga tayyor",
+    "event_moved": "{name} «{subject}» uchrashuvini ko‘chirdi"
+  },
+  "QuickCreate": {
+    "open": "Yaratish",
+    "newTask": "Yangi vazifa",
+    "focus": "{minutes} daqiqa fokus",
+    "newProject": "Yangi loyiha",
+    "newEvent": "Yangi tadbir"
+  },
+  "Task": {
+    "status": {
+      "todo": "Bajarilishi kerak",
+      "in_progress": "Jarayonda",
+      "in_review": "Tekshiruvda",
+      "done": "Bajarildi"
+    },
+    "priority": {
+      "low": "Past",
+      "medium": "O‘rta",
+      "high": "Yuqori",
+      "urgent": "Shoshilinch"
+    },
+    "due": {
+      "label": "Muddat",
+      "today": "Bugun",
+      "tomorrow": "Ertaga",
+      "yesterday": "Kecha",
+      "overdue": "Muddati o‘tgan",
+      "completed": "Yakunlangan"
+    },
+    "estimate": "{hours} soat",
+    "subtasksProgress": "Kichik vazifalar: {done}/{total}",
+    "comments": "{count} ta izoh",
+    "markDone": "«{title}» vazifasini bajarildi deb belgilash",
+    "reopen": "«{title}» vazifasini qayta ochish"
+  },
+  "Tasks": {
+    "subtitle": "{projects} ta loyihada {open} ta ochiq vazifa",
+    "stats": {
+      "open": "Ochiq",
+      "dueThisWeek": "Shu hafta muddati",
+      "overdue": "Muddati o‘tgan",
+      "doneThisWeek": "Shu hafta bajarildi"
+    },
+    "view": {
+      "label": "Ko‘rinish",
+      "board": "Doska",
+      "list": "Ro‘yxat"
+    },
+    "newTask": "Yangi vazifa",
+    "board": {
+      "addTask": "«{status}» ustuniga vazifa qo‘shish"
+    },
+    "list": {
+      "title": "Barcha vazifalar",
+      "count": "Doskada {count} ta",
+      "sortLabel": "Saralash",
+      "sortDue": "Muddat",
+      "sortPriority": "Muhimlik",
+      "toggleGroup": "«{status}» guruhini yig‘ish yoki ochish"
+    },
+    "empty": "Bu filtrlarga mos vazifa yo‘q"
+  },
+  "TaskFilters": {
+    "label": "Vazifa filtrlari",
+    "allProjects": "Barcha loyihalar",
+    "mineOnly": "Faqat meniki",
+    "anyPriority": "Istalgan muhimlik",
+    "search": "Nomi, loyiha yoki odam bo‘yicha filtr"
+  },
+  "TaskDrawer": {
+    "close": "Yopish",
+    "status": "Holat",
+    "assignee": "Ijrochi",
+    "due": "Muddat",
+    "estimate": "Baho",
+    "project": "Loyiha",
+    "subtasks": "Kichik vazifalar",
+    "addSubtask": "Kichik vazifa qo‘shish",
+    "add": "Qo‘shish",
+    "comments": "Izohlar",
+    "noComments": "Hali izoh yo‘q",
+    "writeComment": "Izoh yozing",
+    "post": "Yuborish",
+    "commentFailed": "Izohni yuborib bo‘lmadi. Qayta urinib ko‘ring.",
+    "markDone": "Bajarildi",
+    "reopen": "Qayta ochish",
+    "delete": "Vazifani o‘chirish"
+  },
+  "CreateTask": {
+    "title": "Yangi vazifa",
+    "close": "Yopish",
+    "submit": "Qo‘shish",
+    "fields": {
+      "title": "Nomi",
+      "titlePlaceholder": "Nima qilish kerak?",
+      "project": "Loyiha",
+      "assignee": "Ijrochi",
+      "priority": "Muhimlik",
+      "due": "Muddat",
+      "status": "Holat",
+      "estimate": "Baho (soat)"
+    },
+    "error": "Vazifani yaratib bo‘lmadi. Qayta urinib ko‘ring."
+  },
+  "People": {
+    "count": "{count, plural, one {# kishi} other {# kishi}}",
+    "more": "Yana {count}"
+  },
+  "Home": {
+    "greeting": "{period, select, morning {Xayrli tong} afternoon {Xayrli kun} other {Xayrli kech}}, {name}",
+    "subtitle": "{date} · bugun {meetings, plural, one {# uchrashuv} other {# uchrashuv}} va {tasks, plural, one {# vazifa} other {# vazifa}} qoldi",
+    "stats": {
+      "doneToday": "Bugun bajarildi",
+      "focusToday": "Bugungi fokus",
+      "overdue": "Muddati o‘tgan"
+    },
+    "newTask": "Yangi vazifa",
+    "next": "Keyingi: {time}",
+    "today": {
+      "title": "Bugun",
+      "description": "Halqalarni yoping",
+      "tasks": "Vazifalar",
+      "focus": "Fokus",
+      "meetings": "Uchrashuvlar"
+    },
+    "upNext": {
+      "title": "Keyingi",
+      "calendar": "Kalendar",
+      "now": "Hozir · {end} gacha",
+      "join": "Qo‘shilish",
+      "empty": "Bugun kalendarda boshqa hech narsa yo‘q"
+    },
+    "myTasks": {
+      "title": "Mening vazifalarim",
+      "description": "Bugungi va muddati o‘tganlar",
+      "allTasks": "Barcha vazifalar",
+      "empty": "Bugunga hech narsa yo‘q. Sokinlikdan bahramand bo‘ling."
+    },
+    "lastWeek": {
+      "title": "So‘nggi 7 kun",
+      "description": "Jamoa yakunlagan vazifalar",
+      "openInsights": "Tahlilni ochish",
+      "finished": "7 kunda yakunlandi",
+      "change": "oldingi 7 kunga nisbatan {value}",
+      "chartLabel": "Kunlar bo‘yicha yakunlangan vazifalar",
+      "bar": "{date}: {count, plural, one {# vazifa} other {# vazifa}} yakunlandi",
+      "today": "Bugun"
+    }
+  },
+  "Event": {
+    "kind": {
+      "meeting": "Uchrashuv",
+      "review": "Ko‘rib chiqish",
+      "team": "Jamoa",
+      "focus": "Fokus bloki"
+    },
+    "videoCall": "Videoqo‘ng‘iroq",
+    "today": "Bugun",
+    "tomorrow": "Ertaga",
+    "yesterday": "Kecha",
+    "duration": {
+      "minutes": "{minutes} daq",
+      "hours": "{hours} soat"
+    }
+  },
+  "EventDrawer": {
+    "close": "Yopish",
+    "when": "Qachon",
+    "where": "Qayerda",
+    "nowhere": "Ko‘rsatilmagan",
+    "project": "Loyiha",
+    "noProject": "Loyihasiz",
+    "people": "Ishtirokchilar",
+    "joinCall": "Qo‘ng‘iroqqa qo‘shilish",
+    "remove": "O‘chirish"
+  },
+  "Focus": {
+    "title": "Fokus",
+    "description": "Orolcha vaqtni kuzatadi",
+    "length": "Sessiya davomiyligi",
+    "preset": "{minutes} daq",
+    "ready": "Tayyor",
+    "focusing": "Fokusda",
+    "paused": "Pauza",
+    "break": "Tanaffus",
+    "focusOn": "Fokus obyekti",
+    "noTask": "Vazifasiz — shunchaki fokus",
+    "start": "Fokusni boshlash",
+    "pause": "Pauza",
+    "resume": "Davom etish",
+    "stop": "To‘xtatish",
+    "skipBreak": "Tanaffusni o‘tkazib yuborish",
+    "hours": "{value} soat",
+    "focusedToday": "Bugun fokusda",
+    "focusedSummary": "{hours} · {sessions, plural, one {# sessiya} other {# sessiya}}",
+    "goalProgress": "{goal} dan {hours}",
+    "island": "Fokus taymeri",
+    "justFocus": "Fokus",
+    "focusOnThis": "Shu vazifaga fokus",
+    "inFocus": "Fokusda"
+  },
+  "User": {
+    "status": {
+      "online": "Onlayn",
+      "away": "Joyida yo‘q",
+      "in_focus": "Fokusda",
+      "in_meeting": "Uchrashuvda"
+    },
+    "team": {
+      "product": "Mahsulot",
+      "design": "Dizayn",
+      "engineering": "Muhandislik",
+      "marketing": "Marketing"
+    },
+    "localTime": {
+      "yours": "Sizning vaqtingiz",
+      "same": "Siz bilan bir xil",
+      "ahead": "{hours} soat oldinda",
+      "behind": "{hours} soat orqada"
+    }
+  },
+  "Project": {
+    "status": {
+      "planning": "Rejalashtirish",
+      "in_progress": "Jarayonda",
+      "in_review": "Tekshiruvda",
+      "shipped": "Chiqarilgan"
+    },
+    "color": {
+      "blue": "Ko‘k",
+      "purple": "Binafsha",
+      "pink": "Pushti",
+      "green": "Yashil",
+      "orange": "To‘q sariq",
+      "teal": "Feruza"
+    },
+    "icon": {
+      "rocket": "Raketa",
+      "smartphone": "Telefon",
+      "layout-grid": "To‘r",
+      "leaf": "Barg",
+      "flame": "Olov",
+      "chart-column": "Grafik"
+    },
+    "pin": "Mahkamlash",
+    "pinned": "Mahkamlangan",
+    "pinLabel": "«{name}»ni mahkamlash"
+  },
+  "Projects": {
+    "subtitle": "{inFlight} ta jarayonda · {shipped} ta chiqarilgan",
+    "stats": {
+      "active": "Faol",
+      "shipped": "Chiqarilgan",
+      "onTrack": "Reja bo‘yicha",
+      "dueThisMonth": "Muddati shu oyda"
+    },
+    "filter": {
+      "label": "Loyihalarni ko‘rsatish",
+      "all": "Hammasi",
+      "active": "Faol",
+      "planning": "Rejalashtirish",
+      "shipped": "Chiqarilgan"
+    },
+    "newProject": "Yangi loyiha",
+    "empty": "Bu yerda hali loyihalar yo‘q",
+    "card": {
+      "nextMilestone": "Keyingi bosqich",
+      "noMilestones": "Hali bosqichlar yo‘q",
+      "shipped": "Chiqarilgan",
+      "allMilestonesMet": "Barcha bosqichlar bajarildi",
+      "due": "Muddat: {date}",
+      "tasks": "{done}/{total} ta vazifa"
+    }
+  },
+  "CreateProject": {
+    "title": "Yangi loyiha",
+    "close": "Yopish",
+    "submit": "Yaratish",
+    "fields": {
+      "name": "Nomi",
+      "namePlaceholder": "Nimani ishga tushiryapsiz?",
+      "description": "Tavsif",
+      "descriptionPlaceholder": "Maqsad haqida bir-ikki qator",
+      "color": "Rang",
+      "icon": "Belgi",
+      "lead": "Rahbar",
+      "status": "Holat",
+      "start": "Boshlanish",
+      "due": "Muddat"
+    },
+    "error": "Loyihani yaratib bo‘lmadi. Qayta urinib ko‘ring."
+  },
+  "ProjectPage": {
+    "back": "Barcha loyihalar",
+    "missing": "Bu loyiha endi mavjud emas",
+    "stats": {
+      "progress": "Jarayon",
+      "open": "Ochiq vazifalar",
+      "done": "Bajarildi",
+      "daysLeft": "Qolgan kunlar"
+    },
+    "overview": {
+      "title": "Umumiy ko‘rinish",
+      "lead": "Rahbar",
+      "status": "Holat",
+      "today": "Bugun",
+      "started": "Boshlangan",
+      "due": "Muddat",
+      "people": "Ishtirokchilar",
+      "leadStatus": "Rahbar · {status}"
+    },
+    "milestones": {
+      "title": "Bosqichlar",
+      "reached": "{total} tadan {reached} tasi bajarildi",
+      "done": "Bajarildi",
+      "next": "Keyingi",
+      "toggle": "Bosqich bajarildi: {title}",
+      "empty": "Hali bosqichlar yo‘q"
+    },
+    "comingUp": {
+      "title": "Yaqinda",
+      "calendar": "Taqvim",
+      "empty": "Hech narsa rejalashtirilmagan"
+    },
+    "activity": {
+      "title": "So‘nggi harakatlar",
+      "completed": "<strong>{name}</strong> «{title}»ni yakunladi",
+      "empty": "Hozircha hech narsa"
+    },
+    "burnUp": {
+      "title": "Burn-up",
+      "description": "Loyiha davomida bajarilgan vazifalar umumiy songa nisbatan",
+      "done": "Bajarildi",
+      "total": "Jami",
+      "tasks": "{count} ta vazifa",
+      "summary": "{from} – {to}: {total} tadan {done} ta vazifa bajarildi",
+      "notStarted": "Grafik {date} dan boshlanadi",
+      "openTasks": "«{name}» vazifalari"
+    },
+    "tasks": {
+      "title": "Vazifalar",
+      "summary": "{open} ta ochiq · {done} ta bajarildi",
+      "addTask": "Vazifa qo‘shish",
+      "show": "Ko‘rsatish",
+      "hide": "Yashirish",
+      "empty": "Hali vazifalar yo‘q"
+    },
+    "newEvent": "Yangi tadbir"
+  },
+  "CreateEvent": {
+    "title": "Yangi tadbir",
+    "close": "Yopish",
+    "submit": "Qo‘shish",
+    "fields": {
+      "title": "Nomi",
+      "titlePlaceholder": "Nima rejalashtirilgan?",
+      "kind": "Turi",
+      "project": "Loyiha",
+      "noProject": "Loyihasiz",
+      "date": "Sana",
+      "time": "Boshlanishi",
+      "duration": "Davomiyligi",
+      "location": "Joy",
+      "locationPlaceholder": "Xona yoki manzil",
+      "video": "Videoqo‘ng‘iroq",
+      "people": "Ishtirokchilar"
+    },
+    "error": "Tadbirni yaratib bo‘lmadi. Qayta urinib ko‘ring."
+  },
+  "Calendar": {
+    "subtitle": "Bu hafta {count} ta tadbir",
+    "today": "Bugun",
+    "previousMonth": "Oldingi oy",
+    "nextMonth": "Keyingi oy",
+    "previousWeek": "Oldingi hafta",
+    "nextWeek": "Keyingi hafta",
+    "view": {
+      "label": "Taqvim ko‘rinishi",
+      "month": "Oy",
+      "week": "Hafta"
+    },
+    "newEvent": "Yangi tadbir",
+    "milestone": "Bosqich: {title} · {project}",
+    "dayLabel": "{date}, {count, plural, =0 {tadbirlar yo‘q} other {# ta tadbir}}",
+    "more": "yana +{count}",
+    "dayPanel": {
+      "today": "Bugun",
+      "summary": "{date} · {count, plural, =0 {tadbirlar yo‘q} other {# ta tadbir}}",
+      "addEvent": "Qo‘shish",
+      "noEvents": "Hech narsa rejalashtirilmagan",
+      "dueToday": "Muddati bugun",
+      "dueOn": "Muddati {date}",
+      "noTasks": "Muddatli vazifalar yo‘q"
+    },
+    "week": {
+      "count": "{count} ta tadbir",
+      "hint": "Qo‘shish uchun bo‘sh joyni bosing",
+      "addAt": "Tadbir qo‘shish: {day}, {time}"
+    }
+  },
+  "Team": {
+    "title": "Jamoa",
+    "subtitle": "{people} kishi · {teams} ta jamoa",
+    "all": "Hammasi",
+    "filter": "Jamoa bo‘yicha filtr",
+    "stats": {
+      "online": "Hozir onlayn",
+      "inFocus": "Fokusda",
+      "averageLoad": "O‘rtacha yuklama"
+    },
+    "card": {
+      "you": "Siz",
+      "workload": "Yuklama",
+      "hours": "{hours} soat",
+      "openTasks": "<strong>{count}</strong> ta ochiq vazifa",
+      "profile": "Profil",
+      "email": "Xat yozish: {name}"
+    }
+  },
+  "PersonDrawer": {
+    "close": "Yopish",
+    "status": "Holat",
+    "localTime": "Mahalliy vaqt",
+    "email": "Pochta",
+    "workload": "Yuklama",
+    "load": "{capacity} soatdan {hours}",
+    "openTasks": "{count} ta ochiq vazifa",
+    "noTasks": "Ochiq vazifalar yo‘q",
+    "sendEmail": "Xat yozish"
+  },
+  "Invite": {
+    "open": "Taklif qilish",
+    "close": "Yopish",
+    "title": "Jamoaga taklif qilish",
+    "description": "Taklifni qabul qilishi bilan qo‘shiladi",
+    "submit": "Yuborish",
+    "sentTitle": "Taklif yuborildi",
+    "sentText": "{email} taklifni qabul qilgach jamoaga qo‘shiladi.",
+    "done": "Tayyor",
+    "alreadyInvited": "Bu manzil allaqachon jamoada yoki taklif qilingan",
+    "error": "Taklifni yuborib bo‘lmadi. Qayta urinib ko‘ring.",
+    "fields": {
+      "name": "Ism",
+      "email": "Pochta",
+      "role": "Lavozim",
+      "rolePlaceholder": "Mahsulot dizayneri",
+      "team": "Jamoa"
+    }
+  },
+  "Insights": {
+    "title": "Tahlil",
+    "subtitle": "Jamoa so‘nggi {days} kunda qanday ishladi",
+    "range": "Davr",
+    "rangeOption": "{days} kun",
+    "exportCsv": "CSV eksport",
+    "stats": {
+      "completed": "Bajarildi",
+      "onTimeRate": "O‘z vaqtida",
+      "focusHours": "Fokus soatlari",
+      "cycleTime": "O‘rtacha sikl vaqti",
+      "points": "{value} p.p.",
+      "hoursUnit": " soat",
+      "days": "{value} kun"
+    },
+    "throughput": {
+      "title": "Unumdorlik",
+      "description": "Har kuni bajarilgan vazifalar",
+      "table": "Jadval",
+      "finished": "bajarildi",
+      "change": "oldingi {days} kunga nisbatan {value}",
+      "current": "So‘nggi {days} kun",
+      "previous": "Oldingi {days} kun",
+      "date": "Sana",
+      "chartLabel": "Kunlik bajarilgan vazifalar: {days} kunda {total}. Kunlarni strelkalar bilan almashtiring.",
+      "point": "{date}: hozir {current}, oldingi davrda {previous}"
+    },
+    "byProject": {
+      "title": "Loyihalar bo‘yicha",
+      "description": "Bajarilgan ish qayerga ketdi",
+      "empty": "Bu davrda hech narsa bajarilmagan",
+      "finished": "bajarildi",
+      "project": "Loyiha",
+      "tasks": "Vazifalar",
+      "share": "Ulush"
+    },
+    "focus": {
+      "title": "Fokus",
+      "description": "Jamoaning kunlik fokus soatlari",
+      "summary": "soat · kuniga taxminan {perDay} soat",
+      "hoursShort": "{hours} s",
+      "chartLabel": "Jamoaning kunlik fokus soatlari: {days} kunda {hours}. Kunlarni strelkalar bilan almashtiring.",
+      "point": "{date}: {hours} soat"
+    },
+    "onTime": {
+      "title": "O‘z vaqtida",
+      "description": "So‘nggi {days} kunda bajarilgan vazifalar",
+      "empty": "Bu davrda hech narsa bajarilmagan",
+      "caption": "muddatida yoki undan oldin bajarildi",
+      "onTime": "<strong>{count}</strong> o‘z vaqtida",
+      "late": "<strong>{count}</strong> kechikkan",
+      "slowest": "Eng uzoq ochiq vazifalar",
+      "age": "{days} kun",
+      "open": "ochiq"
+    },
+    "workload": {
+      "title": "Yuklama",
+      "description": "Ochiq vazifalar soatlari haftalik me’yorga nisbatan",
+      "over": "{count} kishi me’yordan ortiq",
+      "allWithin": "Hammasi me’yorda",
+      "legend": {
+        "open": "Ochiq ish",
+        "capacity": "Me’yor",
+        "over": "Me’yordan ortiq"
+      },
+      "meter": "Yuklama: {name}",
+      "value": "{capacity} soatdan {hours}",
+      "hours": "{hours} soat"
+    }
+  },
+  "Settings": {
+    "title": "Sozlamalar",
+    "subtitle": "Profilingiz, Pane ko‘rinishi va u sizni qachon bezovta qilishi",
+    "sections": "Sozlamalar bo‘limlari",
+    "profile": {
+      "title": "Profil",
+      "description": "Jamoa sizni qanday ko‘radi",
+      "name": "Ism",
+      "email": "Pochta",
+      "role": "Lavozim"
+    },
+    "notifications": {
+      "title": "Bildirishnomalar",
+      "description": "Pane sizga nimani eslatadi",
+      "mentions": {
+        "title": "Eslatishlar",
+        "description": "Kimdir sizni @eslatganda"
+      },
+      "dueDates": {
+        "title": "Muddatlar",
+        "description": "Vazifangiz muddati kuni ertalab"
+      },
+      "meetings": {
+        "title": "Uchrashuvlar",
+        "description": "Boshlanishidan besh daqiqa oldin"
+      },
+      "dailyDigest": {
+        "title": "Kunlik xulosa",
+        "description": "Soat 9:00 da bitta xulosa"
+      },
+      "focusFinished": {
+        "title": "Fokus tugadi",
+        "description": "Sessiya tugaganda"
+      }
+    },
+    "appearance": {
+      "title": "Ko‘rinish",
+      "description": "Butun ilova shisha orqali rang oladi",
+      "theme": {
+        "title": "Mavzu",
+        "description": "«Avto» tizimga ergashadi",
+        "light": "Yorug‘",
+        "dark": "Qorong‘i",
+        "system": "Avto"
+      },
+      "wallpaper": {
+        "title": "Fon rasmi",
+        "names": {
+          "ash": "Kul",
+          "sand": "Qum",
+          "sage": "Shalfey",
+          "aurora": "Avrora",
+          "smoke": "Tutun",
+          "tide": "To‘lqin",
+          "bloom": "Gullash",
+          "ember": "Cho‘g‘",
+          "grove": "Bog‘",
+          "dusk": "Shom"
+        }
+      },
+      "accent": {
+        "title": "Urg‘u rangi",
+        "names": {
+          "blue": "Ko‘k",
+          "purple": "Binafsha",
+          "raspberry": "Malina",
+          "rust": "Zang",
+          "green": "Yashil",
+          "graphite": "Grafit"
+        }
+      },
+      "glass": {
+        "title": "Shisha",
+        "description": "«Shaffof» fon rasmini ko‘proq ko‘rsatadi",
+        "clear": "Shaffof",
+        "tinted": "Rangli"
+      },
+      "reduceTransparency": {
+        "title": "Shaffoflikni kamaytirish",
+        "description": "Yaxlit sirtlar, xira shishasiz"
+      }
+    },
+    "focus": {
+      "title": "Fokus",
+      "description": "Orolcha yuritadigan taymer",
+      "session": "Sessiya",
+      "break": "Tanaffus",
+      "minutesUnit": "daq",
+      "shorterSession": "Sessiyani qisqartirish",
+      "longerSession": "Sessiyani uzaytirish",
+      "shorterBreak": "Tanaffusni qisqartirish",
+      "longerBreak": "Tanaffusni uzaytirish",
+      "startTitle": "Hozir sessiyani boshlash",
+      "startDescription": "{minutes} daqiqa, keyin {breakMinutes} daqiqalik tanaffus",
+      "running": "Sessiya allaqachon ketmoqda",
+      "start": "Boshlash"
+    },
+    "data": {
+      "title": "Ma’lumotlar",
+      "description": "Demo ish maydonining nusxangiz",
+      "export": {
+        "title": "Vazifalarni CSV ga eksport qilish",
+        "description": "{count} ta vazifa, har biri bitta qatorda"
+      },
+      "reset": {
+        "title": "Demo ma’lumotlarni tiklash",
+        "description": "Namuna ish maydoniga qaytish",
+        "confirmTitle": "Demo ma’lumotlar tiklansinmi?",
+        "confirmText": "Vazifalar, loyihalar, tadbirlar, izohlar va fokus sessiyalari namunaga qaytadi. Ko‘rinish va fokus sozlamalari saqlanadi.",
+        "cancel": "Bekor qilish",
+        "confirm": "Tiklash",
+        "resetting": "Tiklanmoqda…",
+        "error": "Ma’lumotlarni tiklab bo‘lmadi. Qayta urinib ko‘ring.",
+        "done": "Demo ma’lumotlar namunaga qaytarildi."
+      }
+    }
+  }
+}
